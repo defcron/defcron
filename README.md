@@ -8,6 +8,8 @@ I offer a fixed-scope **CAD $1,000 release review** for one staging workflow, wi
 
 To discuss a release, email [jeremy@jeremycarter.ca](mailto:jeremy@jeremycarter.ca). Include the workflow, target release date, and the test environment you can share.
 
+For teams running their own cutover, the [offline commerce QA kit](https://wurk.fun/store/05126bad-2c6b-4b87-a717-69d2cf492bf2) includes local CSV checks, sample data, and a sign-off worksheet.
+
 ## Open-source projects
 
 - [Release Contract Watch](https://github.com/defcron/release-contract-watch) checks API and MCP release contracts against fixtures.
