@@ -12,6 +12,7 @@ For teams running their own cutover, the [offline commerce QA kit](https://wurk.
 
 ## Open-source projects
 
+- [Document Extraction Scorecard](https://github.com/defcron/document-extraction-scorecard) checks normalized extraction output against a synthetic answer key in CI.
 - [Release Contract Watch](https://github.com/defcron/release-contract-watch) checks API and MCP release contracts against fixtures.
 - [Internet Archive MCP connector](https://github.com/defcron/archivedotorg-mcp-unofficial) exposes Internet Archive and Wayback tools to MCP clients.
 - [Base Stock Reference Check](https://github.com/defcron/base-stock-reference-check) compares published token metadata with finalized Base state.
