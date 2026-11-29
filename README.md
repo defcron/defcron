@@ -15,3 +15,7 @@ For teams running their own cutover, the [offline commerce QA kit](https://wurk.
 - [Release Contract Watch](https://github.com/defcron/release-contract-watch) checks API and MCP release contracts against fixtures.
 - [Internet Archive MCP connector](https://github.com/defcron/archivedotorg-mcp-unofficial) exposes Internet Archive and Wayback tools to MCP clients.
 - [Base Stock Reference Check](https://github.com/defcron/base-stock-reference-check) compares published token metadata with finalized Base state.
+
+## Sponsor open-source maintenance
+
+Help maintain the public release checks, browser QA fixtures, and Internet Archive connector through [one-time sponsorship](https://github.com/sponsors/defcron?frequency=one-time) or [monthly sponsorship](https://github.com/sponsors/defcron?frequency=recurring).
