@@ -4,7 +4,7 @@ I build and test browser workflows, developer APIs, and tools for AI assistants.
 
 ## Release QA
 
-I offer a fixed-scope **CAD $1,000 release review** for one staging workflow, with reproducible checks and a short evidence report. See the scope for [browser and website QA](https://extension-release-review.defcronyke.workers.dev/#web-qa), [commerce migrations](https://extension-release-review.defcronyke.workers.dev/#commerce-qa), or [MCP integrations](https://extension-release-review.defcronyke.workers.dev/#mcp-review).
+I offer a fixed-scope **CAD $1,000 release review** for one staging workflow, with reproducible checks and a short evidence report. See the scope and booking options for [Chrome and Firefox extensions](https://extension-release-review.defcronyke.workers.dev/#extension-review), [website releases](https://extension-release-review.defcronyke.workers.dev/#web-qa), [commerce migrations](https://extension-release-review.defcronyke.workers.dev/#commerce-qa), [MCP integrations](https://extension-release-review.defcronyke.workers.dev/#mcp-review), or [document extraction](https://extension-release-review.defcronyke.workers.dev/#document-qa).
 
 To discuss a release, email [jeremy@jeremycarter.ca](mailto:jeremy@jeremycarter.ca). Include the workflow, target release date, and the test environment you can share.
 
