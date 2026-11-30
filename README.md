@@ -20,3 +20,5 @@ For teams running their own cutover, the [offline commerce QA kit](https://wurk.
 ## Sponsor open-source maintenance
 
 Help maintain the public release checks, browser QA fixtures, and Internet Archive connector through [one-time sponsorship](https://github.com/sponsors/defcron?frequency=one-time) or [monthly sponsorship](https://github.com/sponsors/defcron?frequency=recurring).
+
+You can also [sponsor the gptenv organization](https://github.com/sponsors/gptenv) to support its open-source projects.
