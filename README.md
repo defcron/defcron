@@ -15,9 +15,17 @@ For teams running their own cutover, the **Offline Commerce Cutover QA Kit** inc
 
 The **Offline Archive Export QA Kit** checks inventory drift, downloaded WARC bytes, and replica fixity locally. [US$49 instant download](https://shieldz.cash/unlock/1mCav-DyAr2vAsrYRm7i) · [Sample check](https://gist.github.com/defcron/5edf3bce04c7f926a283a8a4822023c4) · [C$1,000 archive export and replay review](https://extension-release-review.defcronyke.workers.dev/#archive-replay-qa).
 
+The **MusicXML Round-Trip QA Starter Kit** compares score exports locally and flags changes to notes and timing. [US$32.22 instant download](https://shieldz.cash/unlock/5FXYXBGEQgp2jaLVxVoy) · [Free worked example](https://musicxml-roundtrip-check.defcronyke.workers.dev/example).
+
+## Night Shift Relay
+
+[Play the six-route browser puzzle for free](https://defcron.github.io/night-shift-relay/). The [US$4.99 offline edition](https://shieldz.cash/unlock/2APBKGCwMDKI0mnggv2E) includes a standalone game and route guide. [Order a site-hosting license](https://wurk.fun/store/e37906da-fd82-41ae-a8f1-c9239c3ee4d6) to host the game on your own site.
+
 ## Open-source projects
 
 - [Document Extraction Scorecard](https://github.com/defcron/document-extraction-scorecard) checks normalized extraction output against a synthetic answer key in CI.
+- [gptenv x402 services](https://gptenv-x402-catalog.defcronyke.workers.dev/) provides 106 checks for invoices, data imports, release records, and other workflows. Worked examples are free. Custom requests cost 0.04 USDC on Base.
+- [n8n email retry ledger](https://gist.github.com/defcron/89cf67994025e608966d875d30ea42dd) demonstrates how to keep a workflow retry from resending a message the provider may already have accepted.
 - [Release Contract Watch](https://github.com/defcron/release-contract-watch) checks API and MCP release contracts against fixtures.
 - [Internet Archive MCP connector](https://github.com/defcron/archivedotorg-mcp-unofficial) exposes Internet Archive and Wayback tools to MCP clients.
 - [Base Stock Reference Check](https://github.com/defcron/base-stock-reference-check) compares published token metadata with finalized Base state.
