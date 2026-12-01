@@ -13,6 +13,8 @@ To discuss a release, email [jeremy@jeremycarter.ca](mailto:jeremy@jeremycarter.
 
 For teams running their own cutover, the **Offline Commerce Cutover QA Kit** includes local CSV checks, sample data, and a sign-off worksheet. [49 USDC on Base for an immediate ZIP download](https://gptenv-x402-catalog.defcronyke.workers.dev/commerce-kit) · [US$49 on WURK with delivery through order chat](https://wurk.fun/store/05126bad-2c6b-4b87-a717-69d2cf492bf2).
 
+The **Offline Archive Export QA Kit** checks inventory drift, downloaded WARC bytes, and replica fixity locally. [US$49 instant download](https://shieldz.cash/unlock/1mCav-DyAr2vAsrYRm7i) · [Sample check](https://gist.github.com/defcron/5edf3bce04c7f926a283a8a4822023c4) · [C$1,000 archive export and replay review](https://extension-release-review.defcronyke.workers.dev/#archive-replay-qa).
+
 ## Open-source projects
 
 - [Document Extraction Scorecard](https://github.com/defcron/document-extraction-scorecard) checks normalized extraction output against a synthetic answer key in CI.
