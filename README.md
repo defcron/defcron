@@ -4,7 +4,10 @@ I build and test browser workflows, developer APIs, and tools for AI assistants.
 
 ## Release QA
 
-I offer a fixed-scope **CAD $1,000 release review** for one staging workflow, with reproducible checks and a short evidence report. See the scope and booking options for [Chrome and Firefox extensions](https://extension-release-review.defcronyke.workers.dev/#extension-review), [website releases](https://extension-release-review.defcronyke.workers.dev/#web-qa), [commerce migrations](https://extension-release-review.defcronyke.workers.dev/#commerce-qa), [MCP integrations](https://extension-release-review.defcronyke.workers.dev/#mcp-review), or [document extraction](https://extension-release-review.defcronyke.workers.dev/#document-qa).
+I offer fixed-scope **C$1,000 release reviews** with reproducible checks and an evidence report.
+
+- **Chrome and Firefox extensions.** One release, with package checks and up to three agreed workflows tested in both browsers. [Scope and CAD booking](https://extension-release-review.defcronyke.workers.dev/#extension-qa) · [Sample report](https://gist.github.com/defcron/87c01389cfbb5f4f9a2fd3e8d87461a9#file-sample-morph-release-review-md) · [US$800 WURK checkout in USDC](https://wurk.fun/store/076d76af-3a28-4dac-a55a-fb3ba6b952e6)
+- **Other reviews.** [Website releases](https://extension-release-review.defcronyke.workers.dev/#web-qa), [commerce migrations](https://extension-release-review.defcronyke.workers.dev/#commerce-qa), [MCP integrations](https://extension-release-review.defcronyke.workers.dev/#mcp-review), and [document extraction](https://extension-release-review.defcronyke.workers.dev/#document-qa).
 
 To discuss a release, email [jeremy@jeremycarter.ca](mailto:jeremy@jeremycarter.ca). Include the workflow, target release date, and the test environment you can share.
 
