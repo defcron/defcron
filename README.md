@@ -11,7 +11,7 @@ I offer fixed-scope **C$1,000 release reviews** with reproducible checks and an 
 
 To discuss a release, email [jeremy@jeremycarter.ca](mailto:jeremy@jeremycarter.ca). Include the workflow, target release date, and the test environment you can share.
 
-For teams running their own cutover, the [offline commerce QA kit](https://wurk.fun/store/05126bad-2c6b-4b87-a717-69d2cf492bf2) includes local CSV checks, sample data, and a sign-off worksheet.
+For teams running their own cutover, the **Offline Commerce Cutover QA Kit** includes local CSV checks, sample data, and a sign-off worksheet. [49 USDC on Base for an immediate ZIP download](https://gptenv-x402-catalog.defcronyke.workers.dev/commerce-kit) · [US$49 on WURK with delivery through order chat](https://wurk.fun/store/05126bad-2c6b-4b87-a717-69d2cf492bf2).
 
 ## Open-source projects
 
